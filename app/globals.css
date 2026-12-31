@@ -4,84 +4,75 @@
 
 @custom-variant dark (&:is(.dark *));
 
-:root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
+:root,
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  color-scheme: dark;
+
+  /* Ink + slate neutrals */
+  --background: oklch(0.165 0.016 265);
+  --foreground: oklch(0.96 0.006 250);
+
+  --card: oklch(0.225 0.02 265);
+  --card-foreground: oklch(0.96 0.006 250);
+  --card-back-from: oklch(0.3 0.03 268);
+  --card-back-to: oklch(0.215 0.024 266);
+
+  --popover: oklch(0.21 0.02 265);
+  --popover-foreground: oklch(0.96 0.006 250);
+
+  /* Amber lamp accent */
+  --primary: oklch(0.82 0.15 78);
+  --primary-foreground: oklch(0.24 0.04 70);
+
+  --secondary: oklch(0.27 0.022 265);
+  --secondary-foreground: oklch(0.96 0.006 250);
+
+  --muted: oklch(0.25 0.02 265);
+  --muted-foreground: oklch(0.68 0.018 260);
+
+  --accent: oklch(0.28 0.024 265);
+  --accent-foreground: oklch(0.96 0.006 250);
+
+  /* Mint for matched pairs */
+  --success: oklch(0.83 0.14 165);
+  --success-foreground: oklch(0.2 0.04 168);
+
+  --destructive: oklch(0.66 0.19 24);
+  --destructive-foreground: oklch(0.98 0.01 24);
+
+  --border: oklch(0.33 0.022 265);
+  --input: oklch(0.3 0.022 265);
+  --ring: oklch(0.82 0.15 78 / 0.7);
+
+  --chart-1: oklch(0.82 0.15 78);
+  --chart-2: oklch(0.83 0.14 165);
+  --chart-3: oklch(0.7 0.06 265);
+  --chart-4: oklch(0.55 0.12 265);
+  --chart-5: oklch(0.68 0.018 260);
+
+  --radius: 0.875rem;
+
+  --sidebar: oklch(0.2 0.018 265);
+  --sidebar-foreground: oklch(0.96 0.006 250);
+  --sidebar-primary: oklch(0.82 0.15 78);
+  --sidebar-primary-foreground: oklch(0.24 0.04 70);
+  --sidebar-accent: oklch(0.28 0.024 265);
+  --sidebar-accent-foreground: oklch(0.96 0.006 250);
+  --sidebar-border: oklch(0.33 0.022 265);
+  --sidebar-ring: oklch(0.82 0.15 78 / 0.7);
 }
 
 @theme inline {
   --font-sans: 'Geist', 'Geist Fallback';
+  --font-display: 'Space Grotesk', 'Geist Fallback';
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
+  --color-card-back-from: var(--card-back-from);
+  --color-card-back-to: var(--card-back-to);
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
@@ -92,6 +83,8 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
@@ -125,38 +118,161 @@
   }
 }
 
-/* 3D Card Flip Transform */
-.rotate-y-180 {
-  transform: rotateY(180deg);
+/* Soft amber / mint wash so the board reads as a lit tabletop */
+.game-surface {
+  background-image:
+    radial-gradient(120% 75% at 50% -12%, oklch(0.82 0.15 78 / 0.13), transparent 60%),
+    radial-gradient(90% 55% at 50% 112%, oklch(0.83 0.14 165 / 0.07), transparent 62%);
 }
 
+/* 3D card flip */
 .perspective-1000 {
   perspective: 1000px;
 }
 
-/* Shake animation for non-matching cards */
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Staggered deal-in when a new board is laid out */
+@keyframes deal-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.86) rotate(-5deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+.animate-deal {
+  animation: deal-in 420ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+
+/* Shake for a miss */
 @keyframes shake {
-  0%, 100% { transform: translateX(0); }
-  10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
-  20%, 40%, 60%, 80% { transform: translateX(4px); }
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-4px);
+  }
+  40% {
+    transform: translateX(4px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
 }
 
 .animate-shake {
-  animation: shake 0.5s ease-in-out;
+  animation: shake 440ms ease-in-out;
 }
 
-/* Pulse glow animation for matching cards */
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
+/* Pop for a match */
+@keyframes match-pop {
+  0% {
     transform: scale(1);
   }
-  50% {
-    box-shadow: 0 0 20px 10px rgba(74, 222, 128, 0.4);
-    transform: scale(1.05);
+  38% {
+    transform: scale(1.08) rotate(-2deg);
+  }
+  70% {
+    transform: scale(0.98) rotate(1deg);
+  }
+  100% {
+    transform: scale(1);
   }
 }
 
-.animate-pulse-glow {
-  animation: pulse-glow 0.6s ease-in-out;
+.animate-match-pop {
+  animation: match-pop 420ms ease-out;
+}
+
+/* Stat bump when a number changes */
+@keyframes stat-bump {
+  0% {
+    transform: scale(1);
+  }
+  38% {
+    transform: scale(1.24);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-stat-bump {
+  display: inline-block;
+  animation: stat-bump 300ms ease-out;
+}
+
+/* Win overlay */
+@keyframes scrim-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-scrim-in {
+  animation: scrim-in 220ms ease-out both;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modal-in 320ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+
+/* Celebration sparks */
+@keyframes spark-fly {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
+  }
+  14% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--spark-x, 0px)), calc(-50% + var(--spark-y, 0px)))
+      scale(1) rotate(var(--spark-r, 0deg));
+  }
+}
+
+.animate-spark {
+  animation: spark-fly 900ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-deal,
+  .animate-shake,
+  .animate-match-pop,
+  .animate-stat-bump,
+  .animate-scrim-in,
+  .animate-modal-in,
+  .animate-spark {
+    animation: none;
+  }
+
+  .card-flip {
+    transition-duration: 1ms;
+  }
 }
